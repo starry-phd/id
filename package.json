@@ -20,7 +20,7 @@
     "loadtest": "npm run build && node scripts/load-test.mjs"
   },
   "dependencies": {
-    "@hono/zod-openapi": "^1.6.3",
+    "@hono/zod-openapi": "^1.6.4",
     "hono": "^4.7.0",
     "zod": "^4.1.0"
   },
